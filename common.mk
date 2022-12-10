@@ -120,11 +120,8 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.bluetooth_le.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.bluetooth_le.xml
 
 # Camera
-$(call soong_config_set,samsungCameraVars,extra_ids,54)
-$(call soong_config_set,samsungCameraVars,needs_sec_reserved_field,true)
-
 PRODUCT_PACKAGES += \
-    android.frameworks.cameraservice.service@2.1.vendor
+    libgrallocusage
 
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.camera.flash-autofocus.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.camera.flash-autofocus.xml \
@@ -243,6 +240,7 @@ PRODUCT_PACKAGES += \
     init.qti.display_boot.rc \
     init.recovery.qcom.rc \
     init.samsung.bsp.rc \
+    init.samsung.camera.rc \
     init.samsung.display.rc \
     init.samsung.connector.rc \
     init.samsung.rc \
