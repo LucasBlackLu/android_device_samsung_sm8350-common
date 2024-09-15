@@ -20,3 +20,6 @@ ro.vendor.qti.va_odm.support=1
 
 # Radio
 ril.subscription.types=NV,RUIM
+
+# Logs 
+persist.log.tag.ACDB-LOADER=S
