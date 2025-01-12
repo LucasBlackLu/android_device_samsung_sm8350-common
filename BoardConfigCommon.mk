@@ -7,7 +7,7 @@ BUILD_BROKEN_DUP_RULES := true
 BUILD_BROKEN_ELF_PREBUILT_PRODUCT_COPY_FILES := true
 BUILD_BROKEN_INCORRECT_PARTITION_IMAGES := true
 
-COMMON_PATH := device/samsung/sm8350-common
+LOCAL_PATH := device/samsung/sm8350-common
 
 # Architecture
 TARGET_ARCH := arm64
@@ -72,16 +72,16 @@ SOONG_CONFIG_samsungCameraVars_needs_sec_torch_strength_before_init := true
 TARGET_GRALLOC_HANDLE_HAS_RESERVED_SIZE := true
 
 # Filesystem
-TARGET_FS_CONFIG_GEN := $(COMMON_PATH)/config.fs
+TARGET_FS_CONFIG_GEN := $(LOCAL_PATH)/config.fs
 
 # HIDL
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE := \
-    $(COMMON_PATH)/vintf/framework_compatibility_matrix.xml \
+    $(LOCAL_PATH)/vintf/framework_compatibility_matrix.xml \
     hardware/qcom-caf/common/vendor_framework_compatibility_matrix.xml \
     hardware/qcom-caf/common/vendor_framework_compatibility_matrix_legacy.xml \
     hardware/samsung/vintf/samsung_framework_compatibility_matrix.xml
 
-DEVICE_MANIFEST_FILE := $(COMMON_PATH)/vintf/manifest_lahaina.xml
+DEVICE_MANIFEST_FILE := $(LOCAL_PATH)/vintf/manifest_lahaina.xml
 DEVICE_MATRIX_FILE := hardware/qcom-caf/common/compatibility_matrix.xml
 
 # Kernel
@@ -155,10 +155,10 @@ PRODUCT_PLATFORM := lahaina
 TARGET_BOARD_PLATFORM := lahaina
 
 # Properties
-TARGET_ODM_PROP += $(COMMON_PATH)/odm.prop
-TARGET_PRODUCT_PROP += $(COMMON_PATH)/product.prop
-TARGET_SYSTEM_EXT_PROP += $(COMMON_PATH)/system_ext.prop
-TARGET_VENDOR_PROP += $(COMMON_PATH)/vendor.prop
+TARGET_ODM_PROP += $(LOCAL_PATH)/odm.prop
+TARGET_PRODUCT_PROP += $(LOCAL_PATH)/product.prop
+TARGET_SYSTEM_EXT_PROP += $(LOCAL_PATH)/system_ext.prop
+TARGET_VENDOR_PROP += $(LOCAL_PATH)/vendor.prop
 
 # QCOM
 BOARD_USES_QCOM_HARDWARE := true
@@ -170,14 +170,14 @@ BOARD_INCLUDE_RECOVERY_DTBO := true
 BOARD_RAMDISK_USE_LZ4 := true
 BOARD_RECOVERY_MKBOOTIMG_ARGS += --header_version 2
 TARGET_NO_RECOVERY := false
-TARGET_RECOVERY_FSTAB := $(COMMON_PATH)/recovery/root/fstab.qcom
+TARGET_RECOVERY_FSTAB := $(LOCAL_PATH)/recovery/root/fstab.qcom
 TARGET_RECOVERY_PIXEL_FORMAT := BGRA_8888
 TARGET_USERIMAGES_SPARSE_F2FS_DISABLED := false
 TARGET_USERIMAGES_USE_F2FS := true
 TARGET_USES_MKE2FS := true
 
 # Releasetools
-TARGET_RELEASETOOLS_EXTENSIONS := $(COMMON_PATH)/releasetools
+TARGET_RELEASETOOLS_EXTENSIONS := $(LOCAL_PATH)/releasetools
 
 # RIL
 ENABLE_VENDOR_RIL_SERVICE := true
@@ -200,14 +200,14 @@ BOARD_ROOT_EXTRA_FOLDERS := \
     prism \
     spu
 
-BOARD_VENDOR_SEPOLICY_DIRS += $(COMMON_PATH)/sepolicy/vendor
-SYSTEM_EXT_PUBLIC_SEPOLICY_DIRS += $(COMMON_PATH)/sepolicy/public
+BOARD_VENDOR_SEPOLICY_DIRS += $(LOCAL_PATH)/sepolicy/vendor
+SYSTEM_EXT_PUBLIC_SEPOLICY_DIRS += $(LOCAL_PATH)/sepolicy/public
 
 # IMS (ImsStack/ImsMedia) - see ims/ims.mk
 ifneq ($(wildcard packages/modules/ImsMedia/sepolicy/system_ext/private/imsmedia.te),)
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += \
     packages/modules/ImsMedia/sepolicy/system_ext/private \
-    $(COMMON_PATH)/ims/sepolicy/system_ext/private
+    $(LOCAL_PATH)/ims/sepolicy/system_ext/private
 endif
 
 # Treble
@@ -231,7 +231,7 @@ BOARD_AVB_SYSTEM_ALGORITHM := SHA256_RSA2048
 BOARD_AVB_SYSTEM_ROLLBACK_INDEX_LOCATION := 1
 
 # Fastboot
-TARGET_BOARD_FASTBOOT_INFO_FILE := $(COMMON_PATH)/fastboot-info.txt
+TARGET_BOARD_FASTBOOT_INFO_FILE := $(LOCAL_PATH)/fastboot-info.txt
 
 # Get non-open-source specific aspects
 include vendor/samsung/sm8350-common/BoardConfigVendor.mk
