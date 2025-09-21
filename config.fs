@@ -25,6 +25,12 @@ value:2908
 [AID_VENDOR_QTR]
 value:2909
 
+[AID_VENDOR_SYSTEM_RESERVED_STORAGE]
+value:5678
+
+[AID_VENDOR_SECDIR]
+value:5050
+
 [vendor/bin/pm-service]
 mode: 0755
 user: AID_SYSTEM
