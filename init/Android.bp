@@ -128,6 +128,13 @@ prebuilt_etc {
     vendor: true,
 }
 
+prebuilt_etc {
+    name: "vendor.samsung.rild.rc",
+    src: "vendor.samsung.rild.rc",
+    sub_dir: "init/",
+    vendor: true,
+}
+
 sh_binary {
     name: "init.class_main.sh",
     src: "init.class_main.sh",
