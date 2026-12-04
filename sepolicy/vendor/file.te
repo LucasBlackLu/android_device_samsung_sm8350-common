@@ -5,6 +5,10 @@ type vendor_audiopcm_data_file, data_file_type, file_type;
 type vendor_convergence_data_file, data_file_type, file_type;
 type vendor_gps_file, data_file_type, file_type;
 
+# Sysfs
+type sysfs_camera, sysfs_type, r_fs_type, fs_type;
+type sysfs_camera_writable, sysfs_type, r_fs_type, fs_type;
+
 # EFS
 type app_efs_file, file_type;
 type audio_efs_file, file_type;
