@@ -52,6 +52,18 @@ WITH_DEXPREOPT_DEBUG_INFO := false
 TARGET_BOOTLOADER_BOARD_NAME := lahaina
 TARGET_NO_BOOTLOADER := true
 
+# Camera
+SOONG_CONFIG_NAMESPACES += samsungCameraVars
+SOONG_CONFIG_samsungCameraVars += \
+    extra_ids \
+    needs_sec_reserved_field \
+    needs_sec_torch_strength_before_init
+
+# ID=54 is macro
+SOONG_CONFIG_samsungCameraVars_extra_ids := 54
+SOONG_CONFIG_samsungCameraVars_needs_sec_reserved_field := true
+SOONG_CONFIG_samsungCameraVars_needs_sec_torch_strength_before_init := true
+
 # Dexpreopt
 BOARD_USES_SYSTEM_OTHER_ODEX := true
 
