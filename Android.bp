@@ -2,3 +2,9 @@
 // SPDX-FileCopyrightText: The LineageOS Project
 // SPDX-License-Identifier: Apache-2.0
 //
+prebuilt_hidl_interfaces {
+    name: "sec-camera-provider-4-0",
+    interfaces: [
+        "vendor.samsung.hardware.camera.provider@4.0::ISehCameraProvider",
+    ],
+}
