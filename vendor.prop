@@ -158,7 +158,6 @@ vendor.display.enable_early_wakeup=0
 vendor.display.enable_optimize_refresh=1
 vendor.display.idle_time=0
 vendor.display.idle_time_inactive=0
-vendor.display.use_smooth_motion=0
 vendor.gralloc.disable_ubwc=0
 
 # DPM
