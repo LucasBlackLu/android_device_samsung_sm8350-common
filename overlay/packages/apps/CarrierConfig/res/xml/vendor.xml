@@ -14,7 +14,7 @@
         <boolean name="show_4g_for_lte_data_icon_bool" value="true" />
 
         <!-- This device implements a noise suppression device for in call audio-->
-        <bool name="has_in_call_noise_suppression">true</bool>
+        <boolean name="has_in_call_noise_suppression" value="true" />
     </carrier_config>
     <!-- China Broadnet (CBN, 460-15): VoNR-only network, voice needs IMS. -->
     <carrier_config mcc="460" mnc="15">
