@@ -9,7 +9,8 @@
     <bool name="config_imsstack_emergency_mmtel_feature">false</bool>
     <bool name="config_imsstack_rcs_feature">false</bool>
 
-    <!-- Unknown whether the Samsung IRadioData v2 HAL reports dedicated-bearer QoS.
-         If MO/MT calls stall waiting for preconditions/QoS, set this to false. -->
-    <bool name="config_imsstack_dedicated_bearer_qos_supported">true</bool>
+    <!-- The Samsung RIL does not report dedicated-bearer QoS. Waiting for it
+         makes outgoing calls fail with "Media bearer loss" when the QoS timer
+         expires. -->
+    <bool name="config_imsstack_dedicated_bearer_qos_supported">false</bool>
 </resources>
