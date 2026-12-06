@@ -1143,3 +1143,9 @@ vendor/lib64/camera/fdconfigpreviewlite.bin
 vendor/lib64/camera/fdconfigvideo.bin
 vendor/lib64/camera/fdconfigvideolite.bin
 -vendor/bin/hw/android.hardware.keymaster@4.0-strongbox-service-qti
+vendor/bin/vendor.samsung.hardware.security.fkeymaster-service
+vendor/etc/init/vendor.samsung.hardware.security.fkeymaster-service.rc
+vendor/etc/vintf/manifest/vendor.samsung.hardware.security.fkeymaster-service.xml
+vendor/lib64/vendor.samsung.hardware.security.fkeymaster-V1-ndk_platform.so
+vendor/lib/libsensorndkbridge.so
+vendor/lib64/libsensorndkbridge.so
