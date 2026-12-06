@@ -16,4 +16,12 @@
         <!-- This device implements a noise suppression device for in call audio-->
         <bool name="has_in_call_noise_suppression">true</bool>
     </carrier_config>
+    <!-- China Broadnet (CBN, 460-15): VoNR-only network, voice needs IMS. -->
+    <carrier_config mcc="460" mnc="15">
+        <boolean name="carrier_volte_available_bool" value="true" />
+        <boolean name="vonr_enabled_bool" value="true" />
+        <boolean name="carrier_vt_available_bool" value="false" />
+        <boolean name="editable_enhanced_4g_lte_bool" value="true" />
+        <boolean name="carrier_use_ims_first_for_emergency_bool" value="true" />
+    </carrier_config>
 </carrier_config_list>

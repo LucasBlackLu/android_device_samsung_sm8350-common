@@ -225,6 +225,13 @@ BOARD_ROOT_EXTRA_FOLDERS := \
 BOARD_VENDOR_SEPOLICY_DIRS += $(COMMON_PATH)/sepolicy/vendor
 SYSTEM_EXT_PUBLIC_SEPOLICY_DIRS += $(COMMON_PATH)/sepolicy/public
 
+# IMS (ImsStack/ImsMedia) - see ims/ims.mk
+ifneq ($(wildcard packages/modules/ImsMedia/sepolicy/system_ext/private/imsmedia.te),)
+SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += \
+    packages/modules/ImsMedia/sepolicy/system_ext/private \
+    $(COMMON_PATH)/ims/sepolicy/system_ext/private
+endif
+
 # Treble
 BOARD_VNDK_VERSION := current
 
