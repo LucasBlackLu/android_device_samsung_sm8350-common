@@ -1,4 +1,6 @@
 on boot
+    write /sys/class/sec/tsp/cmd "fod_enable,1,1,0"
+
 # Fingerprint sensor
     chmod 0660 /dev/esfp0
     chown system system /dev/esfp0
@@ -32,6 +34,12 @@ on boot
     mkdir /data/vendor/misc/qti_fp/template 0770 system system
 
     mkdir /data/vendor/biometrics 0770 system system
+    mkdir /data/vendor/biometrics/fp 0770 system system
+    mkdir /data/vendor/biometrics/fp/User_0 0770 system system
+    mkdir /data/vendor/biometrics/ta 0770 system system
+    mkdir /data/vendor/biometrics/ta/bta 0770 system system
+    mkdir /data/vendor/biometrics/ta/dta 0770 system system
+    mkdir /data/vendor/biometrics/bk 0770 system system
     mkdir /data/vendor/fpSnrTest 0770 system system
     mkdir /efs/biometrics 0770 system system
     mkdir /efs/biometrics/meta 0770 system system
