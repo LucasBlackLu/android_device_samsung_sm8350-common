@@ -748,7 +748,10 @@ vendor/etc/init/hw/init.qti.kernel.rc
 
 # Keymaster
 vendor/bin/hw/android.hardware.keymaster@4.0-strongbox-service-qti
+vendor/bin/vendor.samsung.hardware.security.fkeymaster-service
 vendor/etc/init/android.hardware.keymaster@4.0-strongbox-service-qti.rc
+vendor/etc/init/vendor.samsung.hardware.security.fkeymaster-service.rc
+vendor/etc/vintf/manifest/vendor.samsung.hardware.security.fkeymaster-service.xml
 vendor/lib64/libhermes_cred.so
 vendor/lib64/libkeymaster_helper.so
 vendor/lib64/libkeymasterdeviceutils.so
@@ -756,6 +759,7 @@ vendor/lib64/libkeymasterutils.so
 vendor/lib64/libqtikeymaster4.so
 vendor/lib64/libskeymaster4device.so
 vendor/lib64/libspcom.so
+vendor/lib64/vendor.samsung.hardware.security.fkeymaster-V1-ndk_platform.so
 
 # Machine Learning
 vendor/etc/lm/AdaptLaunchFeature.xml
@@ -972,6 +976,8 @@ vendor/lib64/vendor.samsung.hardware.radio.bridge@2.1.so
 vendor/lib64/vendor.samsung.hardware.radio.channel@2.0.so
 
 # Sensors
+vendor/lib/libsensorndkbridge.so
+vendor/lib64/libsensorndkbridge.so
 vendor/bin/factory.ssc
 vendor/bin/init.qcom.sensors.sh
 vendor/bin/sensors.qti
