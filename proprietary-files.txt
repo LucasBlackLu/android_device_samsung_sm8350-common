@@ -975,8 +975,6 @@ vendor/lib64/vendor.samsung.hardware.radio.bridge@2.1.so
 vendor/lib64/vendor.samsung.hardware.radio.channel@2.0.so
 
 # Sensors
-vendor/lib/libsensorndkbridge.so
-vendor/lib64/libsensorndkbridge.so
 vendor/bin/factory.ssc
 vendor/bin/init.qcom.sensors.sh
 vendor/bin/sensors.qti
@@ -1049,6 +1047,7 @@ vendor/etc/sensors/config/sns_tilt_sw_enabled.json
 vendor/etc/sensors/config/sns_tilt_to_wake.json
 vendor/etc/sensors/sns_reg_config
 vendor/lib/libsensorlistener.so
+vendor/lib/libsensorndkbridge.so
 vendor/lib/libsensorslog.so
 vendor/lib/libsns_device_mode_stub.so
 vendor/lib/libsns_fastRPC_util.so
@@ -1064,6 +1063,7 @@ vendor/lib/sensors.ssc.so
 vendor/lib64/libSNPE.so
 vendor/lib64/libnanopb.so
 vendor/lib64/libsensorlistener.so
+vendor/lib64/libsensorndkbridge.so
 vendor/lib64/libsensorslog.so
 vendor/lib64/libsnpe_dsp_domains_v3.so
 vendor/lib64/libsnpe_wrapper.so
@@ -1273,6 +1273,7 @@ vendor/firmware/vpu20_4v.mdt
 vendor/firmware/vpu20_4v_unsigned.mbn
 
 # IMS (QTI)
+system_ext/app/ImsRcsService/ImsRcsService.apk|f3471d5e42f8378db1f2f4052f2b257d309a4d7c
 system_ext/etc/permissions/com.qualcomm.qti.imscmservice-V2.0-java.xml|bd9fc166b542b4e730f194ebc996957770d9d497
 system_ext/etc/permissions/com.qualcomm.qti.imscmservice-V2.1-java.xml|b40fc74f7d5e58b4e918f952b89a79cf2a5c4088
 system_ext/etc/permissions/com.qualcomm.qti.imscmservice-V2.2-java.xml|bfceff47fb0b55a418bed71de6050d876a776ac7
@@ -1283,37 +1284,38 @@ system_ext/framework/com.qualcomm.qti.imscmservice-V2.0-java.jar|a3dd3c63a73903b
 system_ext/framework/com.qualcomm.qti.imscmservice-V2.1-java.jar|37397174ddb6a75381f80d618d564c1f65d39258
 system_ext/framework/com.qualcomm.qti.imscmservice-V2.2-java.jar|1d4e8902e858dee856bcbf7ba8e068b3d5cdad45
 system_ext/framework/vendor.qti.ims.callcapability-V1.0-java.jar|48e0e8ea252ab4e884c3b263e95c6f86dd64be92
+system_ext/framework/vendor.qti.ims.callcapabilityaidlservice-V1-java.jar|6f14db22ab34dc17d7a49763e819c824d8db9dc1
 system_ext/framework/vendor.qti.ims.callinfo-V1.0-java.jar|01600943ae9e7817ad6886eeaca5d6bdaa03ebdf
+system_ext/framework/vendor.qti.ims.configaidlservice-V1-java.jar|bb3a162c03e9cd8e018e99c5db14de21277a9b7a
 system_ext/framework/vendor.qti.ims.configservice-V1.0-java.jar|f4d15a0fab5de1c16e41c268467ffe17fdf2d566
 system_ext/framework/vendor.qti.ims.configservice-V1.1-java.jar|317a2072912ae494402fbb9d137efa1388ad326a
 system_ext/framework/vendor.qti.ims.connection-V1.0-java.jar|581ee279bf7cf40f12ae1dd7a0eead22822ffcbd
-system_ext/lib64/libimscamera_jni.so|ae7b9dc964cb0d3939e09d91af096b207c978830
-system_ext/lib64/libimsmedia_jni.so|d219e8668bf11c9ae82141e5515c136ffdcc65c5
-system_ext/app/ImsRcsService/ImsRcsService.apk|f3471d5e42f8378db1f2f4052f2b257d309a4d7c
+system_ext/framework/vendor.qti.ims.connectionaidlservice-V1-java.jar|69f11ce206e25f8d3e98ef38b3db7111dcb18df9
+system_ext/framework/vendor.qti.ims.datachannelservice-V1-java.jar|7f749661fe25a275b6399759d71eeca6fc46d333
+system_ext/framework/vendor.qti.ims.datachannelservice-V2-java.jar|46414e08d69e381feb3bd2f4be970834f7bc94c5
+system_ext/framework/vendor.qti.ims.datachannelservice-V3-java.jar|83c5e2c118eb72982a428dac0617cd3789749973
 system_ext/framework/vendor.qti.ims.factory-V1.0-java.jar|2fc5a2d1304b4acf75ff45bb2a179d61bbe0271a
 system_ext/framework/vendor.qti.ims.factory-V1.1-java.jar|f581edbe68a9f60bd8071b1e8227c447d950e755
 system_ext/framework/vendor.qti.ims.factory-V2.0-java.jar|191b8b2b5740443a04a5f1d0641ae8f9ebf2ef7b
 system_ext/framework/vendor.qti.ims.factory-V2.1-java.jar|3bbb66c2d3af7ecec2549a55a29395841174d062
 system_ext/framework/vendor.qti.ims.factory-V2.2-java.jar|b87881f7e40833576c13584c9ce76672c059d4e3
-system_ext/framework/vendor.qti.ims.rcssip-V1.0-java.jar|c366afa3f7d9f8e6548d0aa420eaab9708fdeff1
-system_ext/framework/vendor.qti.ims.rcssip-V1.1-java.jar|d575e9d6ca639d4d8f272f160b4d5f1e359fec17
-system_ext/framework/vendor.qti.ims.rcssip-V1.2-java.jar|2faddd2d85cef1196a6bf028337dd5d198d0796e
-system_ext/framework/vendor.qti.ims.rcsuce-V1.0-java.jar|64ccbb83a85b20b82664ee0e80ff5aa984de662e
-system_ext/framework/vendor.qti.ims.rcsuce-V1.1-java.jar|c6d520e5a2a518cabef1cfc7b7549f63ae284f5f
-system_ext/framework/vendor.qti.ims.rcsuce-V1.2-java.jar|72f2ee30c671472609afdc7436ebc7729b5a0fcb
-system_ext/framework/vendor.qti.ims.callcapabilityaidlservice-V1-java.jar|6f14db22ab34dc17d7a49763e819c824d8db9dc1
-system_ext/framework/vendor.qti.ims.configaidlservice-V1-java.jar|bb3a162c03e9cd8e018e99c5db14de21277a9b7a
-system_ext/framework/vendor.qti.ims.connectionaidlservice-V1-java.jar|69f11ce206e25f8d3e98ef38b3db7111dcb18df9
-system_ext/framework/vendor.qti.ims.datachannelservice-V1-java.jar|7f749661fe25a275b6399759d71eeca6fc46d333
-system_ext/framework/vendor.qti.ims.datachannelservice-V2-java.jar|46414e08d69e381feb3bd2f4be970834f7bc94c5
-system_ext/framework/vendor.qti.ims.datachannelservice-V3-java.jar|83c5e2c118eb72982a428dac0617cd3789749973
 system_ext/framework/vendor.qti.ims.factoryaidlservice-V1-java.jar|05146eb1e445130c9649de504db34a1bd4f6ca99
 system_ext/framework/vendor.qti.ims.imscmaidlservice-V1-java.jar|03e35637e1b2e817bea6e1fb307d1296143a75ae
 system_ext/framework/vendor.qti.ims.rcsconfig-V1.0-java.jar|ca52d4c3ffa5d60eabea0c186c7871bc052b5725
 system_ext/framework/vendor.qti.ims.rcsconfig-V1.1-java.jar|7d5588962bfbba00eac72299d943e9dc93ae9d9c
 system_ext/framework/vendor.qti.ims.rcsconfig-V2.0-java.jar|7ad3db66afbfea0901b71a3b6c7b22c253cfe922
 system_ext/framework/vendor.qti.ims.rcsconfig-V2.1-java.jar|cbc91710a5582d9cef008817c7d3a368fdd8b0d5
+system_ext/framework/vendor.qti.ims.rcssip-V1.0-java.jar|c366afa3f7d9f8e6548d0aa420eaab9708fdeff1
+system_ext/framework/vendor.qti.ims.rcssip-V1.1-java.jar|d575e9d6ca639d4d8f272f160b4d5f1e359fec17
+system_ext/framework/vendor.qti.ims.rcssip-V1.2-java.jar|2faddd2d85cef1196a6bf028337dd5d198d0796e
 system_ext/framework/vendor.qti.ims.rcssipaidlservice-V1-java.jar|64355b0aea27f7abf27bdeb3e89068b380d0b6be
+system_ext/framework/vendor.qti.ims.rcsuce-V1.0-java.jar|64ccbb83a85b20b82664ee0e80ff5aa984de662e
+system_ext/framework/vendor.qti.ims.rcsuce-V1.1-java.jar|c6d520e5a2a518cabef1cfc7b7549f63ae284f5f
+system_ext/framework/vendor.qti.ims.rcsuce-V1.2-java.jar|72f2ee30c671472609afdc7436ebc7729b5a0fcb
 system_ext/framework/vendor.qti.ims.rcsuceaidlservice-V1-java.jar|db7a8c67ab81c58a9ab2c9f788d13c17e77673f4
 system_ext/framework/vendor.qti.ims.uceaidlservice-V1-java.jar|c1e3719723eb4987055252380e00fd74d5542642
 system_ext/framework/vendor.qti.imsdatachannel.jar|c264e7e155bce3fdd5aac6ad41384e4945704755
+system_ext/lib64/libimscamera_jni.so|ae7b9dc964cb0d3939e09d91af096b207c978830
+system_ext/lib64/libimsmedia_jni.so|d219e8668bf11c9ae82141e5515c136ffdcc65c5
+vendor/lib/libgralloc.qti.so
+vendor/lib/libofflinelog.so
