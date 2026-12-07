@@ -56,13 +56,32 @@ TARGET_NO_BOOTLOADER := true
 SOONG_CONFIG_NAMESPACES += samsungCameraVars
 SOONG_CONFIG_samsungCameraVars += \
     extra_ids \
+    needs_fps_field \
+    needs_sec_get_cam_pos_v1 \
+    needs_sec_get_cam_pos_v2 \
+    needs_sec_qcom_reserved_field \
     needs_sec_reserved_field \
-    needs_sec_torch_strength_before_init
+    needs_sec_torch_strength_before_init \
+    usage_64bit
 
 # ID=54 is macro
 SOONG_CONFIG_samsungCameraVars_extra_ids := 54
+SOONG_CONFIG_samsungCameraVars_needs_fps_field := false
+SOONG_CONFIG_samsungCameraVars_needs_sec_get_cam_pos_v1 := false
+SOONG_CONFIG_samsungCameraVars_needs_sec_get_cam_pos_v2 := false
+SOONG_CONFIG_samsungCameraVars_needs_sec_qcom_reserved_field := false
 SOONG_CONFIG_samsungCameraVars_needs_sec_reserved_field := true
 SOONG_CONFIG_samsungCameraVars_needs_sec_torch_strength_before_init := true
+SOONG_CONFIG_samsungCameraVars_usage_64bit := false
+
+# Types for the select() based camera configurables
+SOONG_CONFIG_TYPE_samsungCameraVars_needs_fps_field := bool
+SOONG_CONFIG_TYPE_samsungCameraVars_needs_sec_get_cam_pos_v1 := bool
+SOONG_CONFIG_TYPE_samsungCameraVars_needs_sec_get_cam_pos_v2 := bool
+SOONG_CONFIG_TYPE_samsungCameraVars_needs_sec_qcom_reserved_field := bool
+SOONG_CONFIG_TYPE_samsungCameraVars_needs_sec_reserved_field := bool
+SOONG_CONFIG_TYPE_samsungCameraVars_needs_sec_torch_strength_before_init := bool
+SOONG_CONFIG_TYPE_samsungCameraVars_usage_64bit := bool
 
 # Dexpreopt
 BOARD_USES_SYSTEM_OTHER_ODEX := true
