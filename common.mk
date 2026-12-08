@@ -413,12 +413,6 @@ BOARD_SHIPPING_API_LEVEL := 30
 PRODUCT_CHARACTERISTICS := nosdcard
 PRODUCT_SHIPPING_API_LEVEL := $(BOARD_SHIPPING_API_LEVEL)
 
-# The 5.4.274 vendor kernel does not implement the FCM level 7 kernel
-# requirements for 5.4.y (5.4.302 minimum LTS, KFENCE, HAVE_MOVE_PUD,
-# CONFIG_AS_IS_LLVM). Keep the kernel VINTF check disabled until the
-# vendor kernel is updated; this must not gate the build for now.
-PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
-
 # Soong Namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(COMMON_PATH) \
