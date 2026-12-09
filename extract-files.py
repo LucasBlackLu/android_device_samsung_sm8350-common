@@ -68,6 +68,10 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('libshim_sensorndkbridge.so'),
      ('vendor/lib/libwvhidl.so', 'vendor/lib/mediadrm/libwvdrmengine.so'): blob_fixup()
         .add_needed('libcrypto_shim.so'),
+     'vendor/lib64/unihal_android.so': blob_fixup()
+        .add_needed('libui_shim.so'),
+     'vendor/etc/init/vendor.samsung.hardware.security.drk@2.0-service.rc': blob_fixup()
+        .regex_replace(r'    interface vendor\.samsung\.hardware\.security\.drk@2\.0::ISehDrk default\n', ''),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
