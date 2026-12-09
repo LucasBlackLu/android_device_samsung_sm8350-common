@@ -57,8 +57,10 @@ blob_fixups: blob_fixups_user_type = {
         .sig_replace('E1 03 15 AA 08 00 40 F9 E3 03 14 AA 08 09 40 F9', 'E1 03 15 AA 08 00 40 F9 03 00 80 D2 08 09 40 F9'),
      ('vendor/lib/libwvhidl.so', 'vendor/lib/mediadrm/libwvdrmengine.so'): blob_fixup()
         .add_needed('libcrypto_shim.so'),
-     ('vendor/lib64/unihal_android.so'): blob_fixup()
+     'vendor/lib64/unihal_android.so': blob_fixup()
         .add_needed('libui_shim.so'),
+     'vendor/etc/init/vendor.samsung.hardware.security.drk@2.0-service.rc': blob_fixup()
+        .regex_replace(r'    interface vendor\.samsung\.hardware\.security\.drk@2\.0::ISehDrk default\n', ''),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
