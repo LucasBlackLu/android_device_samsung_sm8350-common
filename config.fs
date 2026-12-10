@@ -1,3 +1,6 @@
+[AID_VENDOR_SPAY]
+value:5279
+
 [AID_VENDOR_QTI_DIAG]
 value:2901
 
