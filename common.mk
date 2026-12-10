@@ -407,6 +407,16 @@ PRODUCT_PACKAGES += \
     libkeymaster4_1support.vendor
 
 
+# Fingerprint
+PRODUCT_PACKAGES += \
+    android.hardware.biometrics.fingerprint-service.samsung
+
+PRODUCT_COPY_FILES += \
+    frameworks/native/data/etc/android.hardware.fingerprint.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.fingerprint.xml
+
+$(call soong_config_set,samsungUdfpsVars,udfps_zorder,0x20000000u)
+$(call soong_config_set,surfaceflinger,udfps_lib,//hardware/samsung/fingerprint:libudfps_extension.samsung)
+
 # RIL
 PRODUCT_PACKAGES += \
     android.hardware.radio@1.5.vendor \
@@ -462,6 +472,7 @@ PRODUCT_PACKAGES += \
     fstab.qcom \
     fstab.ramplus \
     init.audio.samsung.rc \
+    init.fingerprint.rc \
     init.qcom.factory.rc \
     init.qcom.rc \
     init.qcom.usb.rc \
