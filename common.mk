@@ -231,7 +231,6 @@ PRODUCT_PACKAGES += \
 
 # Init
 PRODUCT_PACKAGES += \
-    fingerprint_common.rc \
     fstab.qcom \
     fstab.ramplus \
     init.audio.samsung.rc \

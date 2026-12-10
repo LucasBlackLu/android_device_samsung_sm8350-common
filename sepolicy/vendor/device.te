@@ -5,6 +5,7 @@ type dsp_block_device, dev_type;
 type dun_device, dev_type;
 type efsblk_device, dev_type;
 type fp_sensor_device, dev_type;
+type goodix_device, dev_type;
 type hiddenblk_device, dev_type;
 type modem_efs_partition_device, dev_type;
 type omr_block_device, dev_type;
