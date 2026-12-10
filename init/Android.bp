@@ -5,77 +5,77 @@
 
 prebuilt_etc {
     name: "fstab.qcom",
-    src: "etc/fstab.qcom",
+    src: "fstab.qcom",
     soc_specific: true,
     vendor: true,
 }
 
 prebuilt_etc {
     name: "init.qcom.factory.rc",
-    src: "etc/hw/init.qcom.factory.rc",
+    src: "init.qcom.factory.rc",
     sub_dir: "init/hw",
     vendor: true,
 }
 
 prebuilt_etc {
     name: "init.qcom.rc",
-    src: "etc/hw/init.qcom.rc",
+    src: "init.qcom.rc",
     sub_dir: "init/hw",
     vendor: true,
 }
 
 prebuilt_etc {
     name: "init.qcom.usb.rc",
-    src: "etc/hw/init.qcom.usb.rc",
+    src: "init.qcom.usb.rc",
     sub_dir: "init/hw",
     vendor: true,
 }
 
 prebuilt_etc {
     name: "init.samsung.bsp.rc",
-    src: "etc/hw/init.samsung.bsp.rc",
+    src: "init.samsung.bsp.rc",
     sub_dir: "init/hw",
     vendor: true,
 }
 
 prebuilt_etc {
     name: "init.samsung.camera.rc",
-    src: "etc/hw/init.samsung.camera.rc",
+    src: "init.samsung.camera.rc",
     sub_dir: "init/hw",
     vendor: true,
 }
 
 prebuilt_etc {
     name: "init.samsung.display.rc",
-    src: "etc/hw/init.samsung.display.rc",
+    src: "init.samsung.display.rc",
     sub_dir: "init/hw",
     vendor: true,
 }
 
 prebuilt_etc {
     name: "init.samsung.connector.rc",
-    src: "etc/hw/init.samsung.connector.rc",
+    src: "init.samsung.connector.rc",
     sub_dir: "init/hw",
     vendor: true,
 }
 
 prebuilt_etc {
     name: "init.samsung.rc",
-    src: "etc/hw/init.samsung.rc",
+    src: "init.samsung.rc",
     sub_dir: "init/hw",
     vendor: true,
 }
 
 prebuilt_etc {
     name: "init.target.rc",
-    src: "etc/hw/init.target.rc",
+    src: "init.target.rc",
     sub_dir: "init/hw",
     vendor: true,
 }
 
 prebuilt_etc {
     name: "fstab.ramplus",
-    src: "etc/fstab.ramplus",
+    src: "fstab.ramplus",
     vendor: true,
 }
 
@@ -88,35 +88,35 @@ prebuilt_etc {
 
 prebuilt_etc {
     name: "init.audio.samsung.rc",
-    src: "etc/init.audio.samsung.rc",
+    src: "init.audio.samsung.rc",
     sub_dir: "init/",
     vendor: true,
 }
 
 prebuilt_etc {
     name: "init.fingerprint.rc",
-    src: "etc/init.fingerprint.rc",
+    src: "init.fingerprint.rc",
     sub_dir: "init/",
     vendor: true,
 }
 
 prebuilt_etc {
     name: "init.nfc.samsung.rc",
-    src: "etc/init.nfc.samsung.rc",
+    src: "init.nfc.samsung.rc",
     sub_dir: "init/",
     vendor: true,
 }
 
 prebuilt_etc {
     name: "init.vendor.rilcommon.rc",
-    src: "etc/init.vendor.rilcommon.rc",
+    src: "init.vendor.rilcommon.rc",
     sub_dir: "init/",
     vendor: true,
 }
 
 prebuilt_etc {
     name: "init.vendor.sysfw.rc",
-    src: "etc/init.vendor.sysfw.rc",
+    src: "init.vendor.sysfw.rc",
     sub_dir: "init/",
     vendor: true,
 }
@@ -124,80 +124,80 @@ prebuilt_etc {
 prebuilt_etc {
     filename: "ueventd.rc",
     name: "ueventd.qcom.rc",
-    src: "etc/ueventd.qcom.rc",
+    src: "ueventd.qcom.rc",
     vendor: true,
 }
 
 prebuilt_etc {
     name: "vendor.samsung.rilchip.qcom.rc",
-    src: "etc/vendor.samsung.rilchip.qcom.rc",
+    src: "vendor.samsung.rilchip.qcom.rc",
     sub_dir: "init/",
     vendor: true,
 }
 
 prebuilt_etc {
     name: "vendor.samsung.rild.rc",
-    src: "etc/vendor.samsung.rild.rc",
+    src: "vendor.samsung.rild.rc",
     sub_dir: "init/",
     vendor: true,
 }
 
 sh_binary {
     name: "init.class_main.sh",
-    src: "bin/init.class_main.sh",
+    src: "init.class_main.sh",
     vendor: true,
 }
 
 sh_binary {
     name: "init.crda.sh",
-    src: "bin/init.crda.sh",
+    src: "init.crda.sh",
     vendor: true,
 }
 
 sh_binary {
     name: "init.mdm.sh",
-    src: "bin/init.mdm.sh",
+    src: "init.mdm.sh",
     vendor: true,
 }
 
 sh_binary {
     name: "init.qcom.coex.sh",
-    src: "bin/init.qcom.coex.sh",
+    src: "init.qcom.coex.sh",
     vendor: true,
 }
 
 sh_binary {
     name: "init.qcom.early_boot.sh",
-    src: "bin/init.qcom.early_boot.sh",
+    src: "init.qcom.early_boot.sh",
     vendor: true,
 }
 
 sh_binary {
     name: "init.qcom.efs.sync.sh",
-    src: "bin/init.qcom.efs.sync.sh",
+    src: "init.qcom.efs.sync.sh",
     vendor: true,
 }
 
 sh_binary {
     name: "init.qcom.sdio.sh",
-    src: "bin/init.qcom.sdio.sh",
+    src: "init.qcom.sdio.sh",
     vendor: true,
 }
 
 sh_binary {
     name: "init.qcom.sh",
-    src: "bin/init.qcom.sh",
+    src: "init.qcom.sh",
     vendor: true,
 }
 
 sh_binary {
     name: "init.qcom.usb.sh",
-    src: "bin/init.qcom.usb.sh",
+    src: "init.qcom.usb.sh",
     vendor: true,
 }
 
 sh_binary {
     name: "qca6234-service.sh",
-    src: "bin/qca6234-service.sh",
+    src: "qca6234-service.sh",
     vendor: true,
 }
