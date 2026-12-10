@@ -71,6 +71,9 @@ SOONG_CONFIG_samsungCameraVars_needs_sec_torch_strength_before_init := true
 # Display
 TARGET_GRALLOC_HANDLE_HAS_RESERVED_SIZE := true
 
+# Fingerprint
+TARGET_SEC_FP_REQUEST_FORCE_CALIBRATE := true
+
 # Filesystem
 TARGET_FS_CONFIG_GEN := $(LOCAL_PATH)/config.fs
 

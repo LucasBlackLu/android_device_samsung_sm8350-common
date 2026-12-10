@@ -1,3 +1,9 @@
+# Fingerprint sensor
+/dev/goodix_fp u:object_r:goodix_device:s0
+/dev/qbt2000_fd u:object_r:fp_sensor_device:s0
+/dev/qbt2000_ipc u:object_r:fp_sensor_device:s0
+/(vendor|system/vendor)/bin/hw/android\.hardware\.biometrics\.fingerprint-service\.samsung u:object_r:hal_fingerprint_default_exec:s0
+
 # Bootdevices
 /dev/block/platform/soc/4804000\.ufshc/by-name/bota          					  u:object_r:botablk_device:s0
 /dev/block/platform/.+/by-name/(cache|CACHE)?							  u:object_r:cache_block_device:s0
