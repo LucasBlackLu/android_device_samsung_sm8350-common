@@ -158,10 +158,10 @@ PRODUCT_PLATFORM := lahaina
 TARGET_BOARD_PLATFORM := lahaina
 
 # Properties
-TARGET_ODM_PROP += $(LOCAL_PATH)/odm.prop
-TARGET_PRODUCT_PROP += $(LOCAL_PATH)/product.prop
-TARGET_SYSTEM_EXT_PROP += $(LOCAL_PATH)/system_ext.prop
-TARGET_VENDOR_PROP += $(LOCAL_PATH)/vendor.prop
+TARGET_ODM_PROP := $(TARGET_ODM_PROP) $(LOCAL_PATH)/odm.prop
+TARGET_PRODUCT_PROP := $(TARGET_PRODUCT_PROP) $(LOCAL_PATH)/product.prop
+TARGET_SYSTEM_EXT_PROP := $(TARGET_SYSTEM_EXT_PROP) $(LOCAL_PATH)/system_ext.prop
+TARGET_VENDOR_PROP := $(TARGET_VENDOR_PROP) $(LOCAL_PATH)/vendor.prop
 
 # QCOM
 BOARD_USES_QCOM_HARDWARE := true
@@ -203,8 +203,8 @@ BOARD_ROOT_EXTRA_FOLDERS := \
     prism \
     spu
 
-BOARD_VENDOR_SEPOLICY_DIRS += $(LOCAL_PATH)/sepolicy/vendor
-SYSTEM_EXT_PUBLIC_SEPOLICY_DIRS += $(LOCAL_PATH)/sepolicy/public
+BOARD_VENDOR_SEPOLICY_DIRS := $(BOARD_VENDOR_SEPOLICY_DIRS) $(LOCAL_PATH)/sepolicy/vendor
+SYSTEM_EXT_PUBLIC_SEPOLICY_DIRS := $(SYSTEM_EXT_PUBLIC_SEPOLICY_DIRS) $(LOCAL_PATH)/sepolicy/public
 
 # IMS (ImsStack/ImsMedia) - see ims/ims.mk
 ifneq ($(wildcard packages/modules/ImsMedia/sepolicy/system_ext/private/imsmedia.te),)
