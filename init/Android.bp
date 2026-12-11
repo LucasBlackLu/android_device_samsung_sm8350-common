@@ -32,6 +32,13 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
+    name: "init.qti.ufs.rc",
+    src: "init.qti.ufs.rc",
+    sub_dir: "init/hw",
+    vendor: true,
+}
+
+prebuilt_etc {
     name: "init.samsung.bsp.rc",
     src: "init.samsung.bsp.rc",
     sub_dir: "init/hw",
@@ -87,15 +94,8 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
-    name: "init.fingerprint.rc",
-    src: "init.fingerprint.rc",
-    sub_dir: "init/",
-    vendor: true,
-}
-
-prebuilt_etc {
-    name: "init.nfc.samsung.rc",
-    src: "init.nfc.samsung.rc",
+    name: "init.sensors.spu.rc",
+    src: "init.sensors.spu.rc",
     sub_dir: "init/",
     vendor: true,
 }
