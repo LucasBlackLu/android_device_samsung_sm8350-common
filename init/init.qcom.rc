@@ -247,38 +247,6 @@ on boot
     chown system system /sys/class/sensors/apds9930-proximity/enable
     chown system system /sys/class/sensors/apds9930-proximity/poll_delay
 
-# Fingerprint sensor
-    chmod 0660 /dev/qbt2000_fd
-    chmod 0660 /dev/qbt2000_ipc
-    chmod 0660 /dev/qbtspi
-    chown system system /dev/qbt2000_fd
-    chown system system /dev/qbt2000_ipc
-    chown system system /dev/qbtspi
-
-    chmod 0660 /dev/goodix_fp
-    chown system system /dev/goodix_fp
-
-    chown system radio /sys/class/fingerprint/fingerprint/type_check
-    chown system radio /sys/class/fingerprint/fingerprint/name
-    chown system radio /sys/class/fingerprint/fingerprint/vendor
-    chown system radio /sys/class/fingerprint/fingerprint/adm
-    chown system radio /sys/class/fingerprint/fingerprint/bfs_values
-    chown system radio /sys/class/fingerprint/fingerprint/position
-    chown system radio /sys/class/fingerprint/fingerprint/cbgecnt
-    chown system radio /sys/class/fingerprint/fingerprint/intcnt
-    chown system radio /sys/class/fingerprint/fingerprint/resetcnt
-    chown system radio /sys/class/fingerprint/fingerprint/wuhbtest
-    chown system radio /sys/class/fingerprint/fingerprint/rb
-
-    mkdir /data/vendor/misc 0770 system system
-    mkdir /data/vendor/misc/qti_fp 0770 system system
-    mkdir /data/vendor/misc/qti_fp/bg_estimation 0770 system system
-    mkdir /data/vendor/misc/qti_fp/calib_test 0770 system system
-    mkdir /data/vendor/misc/qti_fp/template 0770 system system
-    mkdir /data/vendor/biometrics 0770 system system
-    mkdir /data/vendor/fpSnrTest 0770 system system
-    mkdir /efs/biometrics 0770 system system
-    mkdir /efs/biometrics/meta 0770 system system
 
     # Create directory used for display
     # for backward compatibility
@@ -770,18 +738,6 @@ service wifi_ftmd /system/vendor/bin/wifi_ftmd
     socket wififtmd_server dgram 0660 system system
     disabled
     oneshot
-
-#qfp fingerprint daemon
-service qfp-daemon /vendor/bin/qfp-daemon
-	class late_start
-	user system
-	group system drmrpc diag input
-
-# FINGERPRINT FRAMEWORK : starts goodixfingerprintd
-service goodixd /vendor/bin/goodixfingerprintd
-    class late_start
-    user system
-    group media_rw system
 
 on property:vendor.wifi.ftmd.load=true
     insmod /system/lib/modules/pronto/pronto_wlan.ko con_mode=5
