@@ -419,16 +419,10 @@ $(call soong_config_set,surfaceflinger,udfps_lib,//hardware/samsung/fingerprint:
 
 # NFC
 PRODUCT_PACKAGES += \
-    NfcNci \
-    SecureElement \
     Tag \
     android.hardware.nfc-service.nxp \
     android.hardware.secure_element-service.nxp \
-    com.android.nfc_extras \
-    libchrome \
-    libchrome.vendor \
-    libnfc-nci \
-    libnfc_nci_jni
+    com.android.nfc_extras
 
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.nfc.ese.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.nfc.ese.xml \
