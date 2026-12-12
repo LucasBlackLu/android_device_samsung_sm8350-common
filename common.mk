@@ -490,6 +490,7 @@ PRODUCT_PACKAGES += \
     fstab.qcom \
     fstab.ramplus \
     init.audio.samsung.rc \
+    init.audit.rc \
     init.fingerprint.rc \
     init.nfc.samsung.rc \
     init.qcom.factory.rc \
