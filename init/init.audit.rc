@@ -1,0 +1,4 @@
+# The SELinux denials are dropped by the default kernel audit rate (5/s) and
+# backlog (64); raise them early so the enforcing bring-up can see every avc.
+on init
+    exec - root root -- /system/bin/auditctl -r 1600
