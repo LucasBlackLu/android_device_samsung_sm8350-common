@@ -632,6 +632,15 @@ vendor/lib64/libshctrl.so
 vendor/lib64/libdk_vnd_service_core.so
 vendor/lib64/vendor.samsung.hardware.security.drk@2.0.so
 
+# SPU / secure NVM (required for StrongBox setup; the fingerprint TA derives its
+# template key through HwVault, which fails with 72 while the SPU is offline)
+# Source: stock vendor images, G9960ZHUBHYD9
+vendor/bin/sec_nvm
+vendor/bin/spdaemon
+vendor/etc/init/init.spdaemon.rc
+vendor/etc/secnvm/k250a_00000304_c.img
+vendor/etc/secnvm/k250a_00000306.img
+
 # Machine Learning
 vendor/etc/lm/AdaptLaunchFeature.xml
 vendor/lib64/liblearningmodule.so
