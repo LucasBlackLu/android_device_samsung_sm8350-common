@@ -22,8 +22,7 @@ system_ext                                              /system_ext             
 vendor                                                  /vendor                  ext4      ro                                                                    wait,logical,first_stage_mount
 
 # Data
-/dev/block/bootdevice/by-name/userdata                  /data                    f2fs      noatime,nosuid,nodev,discard,usrquota,grpquota,fsync_mode=nobarrier,reserve_root=32768,resgid=5678,inlinecrypt  latemount,wait,check,fileencryption=aes-256-xts:aes-256-cts:v2+inlinecrypt_optimized,quota,reservedsize=128M,sysfs_path=/sys/devices/platform/soc/1d84000.ufshc,checkpoint=fs,fscompress,keydirectory=/metadata/vold/metadata_encryption
-/dev/block/bootdevice/by-name/keyrefuge                 /keyrefuge                f2fs      rw,noatime,nosuid,nodev,discard,fsync_mode=nobarrier,inlinecrypt  wait,check,fileencryption=aes-256-xts:aes-256-cts:v2+inlinecrypt_optimized,nofail
+/dev/block/bootdevice/by-name/userdata                  /data                    f2fs      noatime,nosuid,nodev,discard,usrquota,grpquota,fsync_mode=nobarrier,reserve_root=32768,resgid=5678  latemount,wait,check,quota,reservedsize=128M,sysfs_path=/sys/devices/platform/soc/4804000.ufshc,checkpoint=fs
 /dev/block/by-name/metadata                             /metadata                ext4      noatime,nosuid,nodev,noauto_da_alloc,discard,journal_checksum,data=ordered,errors=panic,sync  wait,formattable,first_stage_mount,check
 
 # EFS, firmware and vendor mounts
