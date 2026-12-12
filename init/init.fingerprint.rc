@@ -32,6 +32,7 @@ on boot
     mkdir /data/vendor/misc/qti_fp/template 0770 system system
 
     mkdir /data/vendor/biometrics 0770 system system
+    mkdir /data/vendor/biometrics/fp 0770 system system
     mkdir /data/vendor/fpSnrTest 0770 system system
     mkdir /efs/biometrics 0770 system system
     mkdir /efs/biometrics/meta 0770 system system
