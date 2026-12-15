@@ -1,0 +1,4 @@
+# Double tap to wake: the power HAL maps the DOUBLE_TAP_TO_WAKE powerhint
+# to the touch controller's aot_enable command (/sys/class/sec/tsp/cmd) and
+# toggles /sys/class/sec/tsp/input/enabled with the interactive state.
+allow hal_power_default sysfs:file w_file_perms;
