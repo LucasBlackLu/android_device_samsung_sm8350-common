@@ -1,0 +1,14 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+android_app_import {
+    name: "com.x1y9.probe",
+    apk: "com.x1y9.probe.apk",
+    privileged: true,
+    presigned: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}

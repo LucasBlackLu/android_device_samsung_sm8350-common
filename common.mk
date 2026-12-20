@@ -550,3 +550,7 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/qmi/msm_irqbalance.conf:$(TARGET_COPY_OUT_VENDOR)/etc/msm_irqbalance.conf \
     $(LOCAL_PATH)/configs/qmi/sec_config:$(TARGET_COPY_OUT_VENDOR)/etc/sec_config \
     $(LOCAL_PATH)/configs/qmi/sec_config_oem:$(TARGET_COPY_OUT_VENDOR)/etc/sec_config_oem
+
+# Hardware diagnostics
+PRODUCT_PACKAGES += \
+    com.x1y9.probe
