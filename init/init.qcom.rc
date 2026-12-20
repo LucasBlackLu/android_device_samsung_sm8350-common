@@ -193,6 +193,7 @@ on boot
     mkdir /dev/socket/wigig 0770 wifi wifi
 
     setprop wifi.interface wlan0
+    setprop wifi.direct.interface p2p-dev-wlan0
 
     setprop ro.telephony.call_ring.multiple false
 
