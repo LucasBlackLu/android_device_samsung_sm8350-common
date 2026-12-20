@@ -497,6 +497,7 @@ PRODUCT_PACKAGES += \
     init.qcom.rc \
     init.qcom.usb.rc \
     init.qti.ufs.rc \
+    init.ramplus.rc \
     init.samsung.bsp.rc \
     init.samsung.display.rc \
     init.samsung.connector.rc \

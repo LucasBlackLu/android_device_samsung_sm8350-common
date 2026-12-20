@@ -1,0 +1,8 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+# Imported from the G9960ZHUBHYD9 vendor image: Samsung's RAM Plus activates
+# the zram swap described by fstab.ramplus once the system has booted.
+on property:sys.boot_completed=1
+    swapon_all /vendor/etc/fstab.ramplus
