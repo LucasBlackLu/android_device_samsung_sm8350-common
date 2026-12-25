@@ -96,10 +96,10 @@ PRODUCT_COPY_FILES += \
     $(CONFIG_HAL_SRC_DIR)/mem_logger_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/mem_logger_config.xml \
     $(CONFIG_HAL_SRC_DIR)/vendor_audio_interfaces.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/vendor_audio_interfaces.xml \
     $(CONFIG_HAL_SRC_DIR)/vendor_audio_interfaces.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vendor_audio_interfaces.xml \
-    $(CONFIG_HAL_SRC_DIR)/mixer_paths_lahaina_mtp.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_lahaina/mixer_paths_lahaina_mtp.xml \
-    $(CONFIG_HAL_SRC_DIR)/mixer_paths_lahaina_mtp.xml:$(TARGET_COPY_OUT_VENDOR)/etc/mixer_paths_lahaina_mtp.xml \
-    $(CONFIG_PAL_SRC_DIR)/resourcemanager_lahaina_mtp.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_lahaina/resourcemanager_lahaina_mtp.xml \
-    $(CONFIG_PAL_SRC_DIR)/resourcemanager_lahaina_mtp.xml:$(TARGET_COPY_OUT_VENDOR)/etc/resourcemanager_lahaina_mtp.xml \
+    $(COMMON_PATH)/audio/configs/mixer_paths_lahaina_t2q.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_lahaina/mixer_paths_lahaina_mtp.xml \
+    $(COMMON_PATH)/audio/configs/mixer_paths_lahaina_t2q.xml:$(TARGET_COPY_OUT_VENDOR)/etc/mixer_paths_lahaina_mtp.xml \
+    $(COMMON_PATH)/audio/configs/resourcemanager_lahaina_t2q.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_lahaina/resourcemanager_lahaina_mtp.xml \
+    $(COMMON_PATH)/audio/configs/resourcemanager_lahaina_t2q.xml:$(TARGET_COPY_OUT_VENDOR)/etc/resourcemanager_lahaina_mtp.xml \
     $(CONFIG_PAL_SRC_DIR)/plugin_manager.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_lahaina/plugin_manager.xml \
     $(CONFIG_PAL_SRC_DIR)/plugin_manager.xml:$(TARGET_COPY_OUT_VENDOR)/etc/plugin_manager.xml \
     $(CONFIG_PAL_SRC_DIR)/usecaseKvManager.xml:$(TARGET_COPY_OUT_VENDOR)/etc/usecaseKvManager.xml \

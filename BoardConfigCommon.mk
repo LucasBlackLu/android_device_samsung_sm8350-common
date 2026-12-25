@@ -213,9 +213,9 @@ TARGET_VENDOR_PROP += $(COMMON_PATH)/vendor.prop
 BOARD_USES_QCOM_HARDWARE := true
 QCOM_SOONG_NAMESPACE := hardware/qcom-caf/sm8350-6.12
 
-# Lahaina-6-12 HAL namespaces (BoardConfigQcom.mk adds the legacy-um ones for
-# lahaina; opt out of the legacy display, data-ipa-cfg-mgr and st-hal paths).
-USE_DEVICE_SPECIFIC_DISPLAY_HAL := true
+# Lahaina-6-12 HAL namespaces. lahaina is in UM_6_12_FAMILY (qcom_defs.mk), so
+# BoardConfigQcom.mk selects the device-specific display namespace natively;
+# the legacy-um data-ipa path still needs opting out (lahaina stays in UM_5_4).
 USE_DEVICE_SPECIFIC_DATA_IPA_CFG_MGR := true
 PRODUCT_SOONG_NAMESPACES += \
     hardware/qcom-caf/sm8350-6.12/data-ipa-cfg-mgr \
