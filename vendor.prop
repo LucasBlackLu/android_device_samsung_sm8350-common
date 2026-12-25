@@ -39,7 +39,7 @@ vendor.audio.enable.mirrorlink=false
 vendor.audio.flac.sw.decoder.24bit=true
 vendor.audio.hal.boot.timeout.ms=20000
 vendor.audio.hal.output.suspend.supported=true
-vendor.audio.hw.aac.encoder=true
+vendor.audio.hw.aac.encoder=false
 vendor.audio.offload.buffer.size.kb=32
 vendor.audio.offload.gapless.enabled=true
 vendor.audio.offload.multiaac.enable=true
@@ -58,6 +58,16 @@ vendor.audio_hal.in_period_size=144
 vendor.audio_hal.period_multiplier=4
 vendor.audio_hal.period_size=192
 vendor.voice.path.for.pcm.voip=true
+
+# AudioReach (Lahaina-6-12)
+ro.boot.product.vendor.sku=lahaina
+vendor.audio.hal.aidl.enabled=true
+vendor.audio.mmap.period_count=64
+vendor.audio.hdr.record.enable=false
+vendor.audio.hdr.spf.record.enable=false
+vendor.audio.compress_capture.enabled=true
+vendor.audio.compress_capture.aac=true
+ro.audio.flinger_standbytime_ms=2000
 
 # Audio Feature
 vendor.audio.feature.a2dp_offload.enable=true

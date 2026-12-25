@@ -23,12 +23,13 @@ TARGET_2ND_CPU_ABI2 := armeabi
 TARGET_2ND_CPU_VARIANT := generic
 TARGET_2ND_CPU_VARIANT_RUNTIME := cortex-a75
 
-# Audio
+# Audio (AudioReach: arpal-lx + graphservices + audio-ar, AIDL)
 AUDIO_FEATURE_ENABLED_AHAL_EXT := false
 AUDIO_FEATURE_ENABLED_DLKM := true
 AUDIO_FEATURE_ENABLED_DS2_DOLBY_DAP := false
 AUDIO_FEATURE_ENABLED_DTS_EAGLE := false
 AUDIO_FEATURE_ENABLED_DYNAMIC_LOG := false
+AUDIO_FEATURE_ENABLED_EC_REF_CAPTURE := true
 AUDIO_FEATURE_ENABLED_EXT_AMPLIFIER := false
 AUDIO_FEATURE_ENABLED_EXTENDED_COMPRESS_FORMAT := true
 AUDIO_FEATURE_ENABLED_GEF_SUPPORT := true
@@ -39,9 +40,13 @@ AUDIO_FEATURE_ENABLED_PROXY_DEVICE := true
 AUDIO_FEATURE_ENABLED_SSR := false
 AUDIO_FEATURE_ENABLED_SVA_MULTI_STAGE := true
 AUDIOSERVER_MULTILIB := 32
-BOARD_SUPPORTS_OPENSOURCE_STHAL := true
+# st-hal-ar (AIDL soundtrigger3) is wired up manually below; the legacy
+# BOARD_SUPPORTS_OPENSOURCE_STHAL path would pull in the removed st-hal namespace.
+BOARD_SUPPORTS_OPENSOURCE_STHAL := false
 BOARD_SUPPORTS_SOUND_TRIGGER := true
 BOARD_USES_ALSA_AUDIO := true
+TARGET_USES_QCOM_AUDIO_AR := true
+TARGET_USES_QCOM_MM_AUDIO := true
 
 # ART
 WITH_DEXPREOPT := true
@@ -187,6 +192,18 @@ TARGET_VENDOR_PROP += $(COMMON_PATH)/vendor.prop
 
 # QCOM
 BOARD_USES_QCOM_HARDWARE := true
+QCOM_SOONG_NAMESPACE := hardware/qcom-caf/sm8350-6.12
+
+# Lahaina-6-12 HAL namespaces (BoardConfigQcom.mk adds the legacy-um ones for
+# lahaina; opt out of the legacy data-ipa-cfg-mgr and st-hal paths here).
+USE_DEVICE_SPECIFIC_DATA_IPA_CFG_MGR := true
+PRODUCT_SOONG_NAMESPACES += \
+    hardware/qcom-caf/sm8350-6.12/data-ipa-cfg-mgr \
+    vendor/qcom/opensource/audio-hal/st-hal-ar
+
+# st-hal-ar resolves libarpal_headers/libar-pal through these namespaces
+$(call soong_config_set,qtiaudio,headers_namespace,hardware/qcom-caf/sm8350-6.12)
+$(call soong_config_set,qtiaudio,libarpal_namespace,hardware/qcom-caf/sm8350-6.12)
 
 # Recovery
 BOARD_HAS_DOWNLOAD_MODE := true
