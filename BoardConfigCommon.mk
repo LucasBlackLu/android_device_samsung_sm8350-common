@@ -141,6 +141,7 @@ BOARD_KERNEL_CMDLINE := \
     cpuinfo.chipname=SM8350 \
     console=null \
     firmware_class.path=/vendor/firmware_mnt/image \
+    init_debug=1 \
     loop.max_part=7 \
     lpm_levels.sleep_disabled=1 \
     msm_rtb.filter=0x237 \
