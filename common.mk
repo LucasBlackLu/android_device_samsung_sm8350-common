@@ -5,6 +5,11 @@
 
 COMMON_PATH := device/samsung/sm8350-common
 
+# SM8350 launched at API 30 (kernel 5.4, kernel FCM 7) but now ships a 6.12
+# kernel; the FCM 7 kernel requirements (4.14/4.19/5.4 LTS) do not apply.
+# Unset OTA VINTF kernel enforcement (build/make guidance option 4).
+PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
+
 # Audio (AudioReach AIDL: audio-ar + arpal-lx + graphservices + AGM)
 PRODUCT_PACKAGES += \
     audiohalservice.qti \
