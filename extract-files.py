@@ -22,12 +22,11 @@ from extract_utils.main import (
 
 namespace_imports = [
     'device/samsung/sm8350-common',
-    'hardware/qcom-caf/sm8350',
+    'hardware/qcom-caf/sm8350-6.12',
     'hardware/samsung',
     'vendor/qcom/opensource/dataservices',
     'vendor/qcom/opensource/commonsys/display',
     'vendor/qcom/opensource/commonsys-intf/display',
-    'vendor/qcom/opensource/display',
 ]
 
 def lib_fixup_vendor_suffix(lib: str, partition: str, *args, **kwargs):

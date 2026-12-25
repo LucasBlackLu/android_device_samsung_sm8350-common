@@ -172,27 +172,39 @@ $(call inherit-product, frameworks/native/build/phone-xhdpi-6144-dalvik-heap.mk)
 # DebugFS
 PRODUCT_SET_DEBUGFS_RESTRICTIONS := true
 
-# Display
+# Display (Lahaina-6-12 CLO display HAL + display-core/intf)
+# libgralloc.qti / libdisplayconfig.qti / libqdMetaData are installed transitively
+# through the composer/allocator services and the Samsung blob dependencies:
+# listing them here would collide with the legacy vendor/qcom/opensource/display
+# namespace that BoardConfigQcom.mk still exports for UM_5_4 platforms.
 PRODUCT_PACKAGES += \
-    android.hardware.graphics.mapper@3.0-impl-qti-display \
     android.hardware.graphics.mapper@4.0-impl-qti-display \
-    gralloc.default \
     init.qti.display_boot.rc \
     init.qti.display_boot.sh \
-    libdisplayconfig.qti \
-    libqdMetaData \
+    libdrmutils \
+    libfilefinder \
+    libgpu_tonemapper \
+    libmapperutils \
+    libqdutils \
+    libsdmcore \
+    libsdmdal \
+    libsdmutils \
+    libsdedrm \
     libtinyxml \
     libtinyxml2 \
+    mapper.qti \
     vendor.display.config@2.0.vendor \
     vendor.qti.hardware.display.allocator-service \
     vendor.qti.hardware.display.composer-service \
-    vendor.qti.hardware.display.mapper@1.1.vendor \
-    vendor.qti.hardware.display.mapper@2.0.vendor \
-    vendor.qti.hardware.display.mapper@3.0.vendor \
+    vendor.qti.hardware.display.demura-service \
     vendor.qti.hardware.display.mapper@4.0.vendor \
+    vendor.qti.hardware.display.snapalloc-impl \
     vendor.qti.hardware.memtrack-service
 
+DISPLAY_HAL_DIR := hardware/qcom-caf/sm8350-6.12/display/hal
+
 PRODUCT_COPY_FILES += \
+    $(DISPLAY_HAL_DIR)/config/clstc_config_library.xml:$(TARGET_COPY_OUT_VENDOR)/etc/clstc_config_library.xml \
     frameworks/native/data/etc/android.hardware.touchscreen.multitouch.jazzhand.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.touchscreen.multitouch.jazzhand.xml
 
 # DRM

@@ -230,7 +230,6 @@ vendor/lib64/libdualcam_refocus_image.so
 vendor/lib64/libdualcam_refocus_video.so
 vendor/lib64/libexifa.camera.samsung.so
 vendor/lib64/libface_landmark.arcsoft.so
-vendor/lib64/libgralloc.qti.so
 vendor/lib64/libhandgesture.arcsoft.so
 vendor/lib64/libhigh_dynamic_range_bokeh.so
 vendor/lib64/libimage_enhancement.arcsoft.so
@@ -493,7 +492,6 @@ vendor/lib64/libhdr_tm.so
 vendor/bin/qdcmss
 vendor/etc/init/qdcmss.rc
 vendor/etc/snapdragon_color_libs_config.xml
-vendor/lib/libdisplayconfig.qti.so
 vendor/lib/libdpps.so
 vendor/lib/libqdcm-mode-parser.so
 vendor/lib/libqdutils.so
@@ -501,7 +499,6 @@ vendor/lib/libsdmcore.so
 vendor/lib/libsdmutils.so
 vendor/lib/libsnapdragoncolor-manager.so
 vendor/lib/libsnapdragoncolor-qdcm.so
-vendor/lib64/libdisplayconfig.qti.so
 vendor/lib64/libdpps.so
 vendor/lib64/libhistogram.so
 vendor/lib64/libqdcm-mode-parser.so
@@ -1317,5 +1314,4 @@ system_ext/framework/vendor.qti.ims.uceaidlservice-V1-java.jar|c1e3719723eb49870
 system_ext/framework/vendor.qti.imsdatachannel.jar|c264e7e155bce3fdd5aac6ad41384e4945704755
 system_ext/lib64/libimscamera_jni.so|ae7b9dc964cb0d3939e09d91af096b207c978830
 system_ext/lib64/libimsmedia_jni.so|d219e8668bf11c9ae82141e5515c136ffdcc65c5
-vendor/lib/libgralloc.qti.so
 vendor/lib/libofflinelog.so
