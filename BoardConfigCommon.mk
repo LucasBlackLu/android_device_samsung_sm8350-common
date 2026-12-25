@@ -214,7 +214,8 @@ BOARD_USES_QCOM_HARDWARE := true
 QCOM_SOONG_NAMESPACE := hardware/qcom-caf/sm8350-6.12
 
 # Lahaina-6-12 HAL namespaces (BoardConfigQcom.mk adds the legacy-um ones for
-# lahaina; opt out of the legacy data-ipa-cfg-mgr and st-hal paths here).
+# lahaina; opt out of the legacy display, data-ipa-cfg-mgr and st-hal paths).
+USE_DEVICE_SPECIFIC_DISPLAY_HAL := true
 USE_DEVICE_SPECIFIC_DATA_IPA_CFG_MGR := true
 PRODUCT_SOONG_NAMESPACES += \
     hardware/qcom-caf/sm8350-6.12/data-ipa-cfg-mgr \
