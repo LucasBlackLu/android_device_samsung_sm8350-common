@@ -14,3 +14,9 @@ type sec_efsblk_device, dev_type;
 type ssdblk_device, dev_type;
 type steady_block_device, dev_type;
 type tz_device, dev_type;
+
+# AudioReach (Lahaina-6-12)
+type vendor_agm_device, dev_type;
+type vendor_dmabuf_audio_heap_device, dev_type, mlstrustedobject;
+type vendor_dmabuf_audio_ml_heap_device, dev_type, mlstrustedobject;
+type vendor_dmabuf_system_uncached_heap_device, dev_type, mlstrustedobject;

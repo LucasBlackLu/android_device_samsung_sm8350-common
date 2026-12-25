@@ -1,3 +1,7 @@
+# AudioReach (AGM/PAL AIDL services registered by audiohalservice.qti)
+vendor.qti.hardware.agm.IAGM/default                                                                     u:object_r:hal_audio_service:s0
+vendor.qti.hardware.pal.IPAL/default                                                                     u:object_r:hal_audio_service:s0
+
 # Radio
 vendor.samsung.hardware.radio.bridge.ISehRadioBridge/slot1          u:object_r:hal_radio_service:s0
 vendor.samsung.hardware.radio.bridge.ISehRadioBridge/slot2          u:object_r:hal_radio_service:s0

@@ -38,6 +38,11 @@
 /dev/android_rndis_qc                        u:object_r:radio_device:s0
 /dev/cdma_.*                                 u:object_r:radio_device:s0
 /dev/dbmdx-[0-9]+                            u:object_r:audio_device:s0
+/dev/audio_pkt                               u:object_r:vendor_agm_device:s0
+/dev/msm_audio_ion                           u:object_r:vendor_agm_device:s0
+/dev/dma_heap/qcom,audio                     u:object_r:vendor_dmabuf_audio_heap_device:s0
+/dev/dma_heap/qcom,audio-ml                  u:object_r:vendor_dmabuf_audio_ml_heap_device:s0
+/dev/dma_heap/qcom,system-uncached           u:object_r:vendor_dmabuf_system_uncached_heap_device:s0
 /dev/dun                                     u:object_r:dun_device:s0
 /dev/esfp[0-9]+                              u:object_r:fp_sensor_device:s0
 /dev/gsm_.*                                  u:object_r:radio_device:s0
@@ -68,6 +73,7 @@
 /mnt/vendor/efs/wifi(/.*)?                   u:object_r:wifi_efs_file:s0
 
 # HALs
+/(vendor|system/vendor)/bin/hw/audiohalservice\.qti                                                        u:object_r:hal_audio_default_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.camera\.provider-service\.samsung                         u:object_r:hal_camera_default_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.health-service\.samsung                                   u:object_r:hal_health_default_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.keymaster@4\.0-service\.samsung                           u:object_r:hal_keymaster_default_exec:s0

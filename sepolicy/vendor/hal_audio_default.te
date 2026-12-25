@@ -11,3 +11,34 @@ allow hal_audio_default vendor_audiopcm_data_file:dir create_dir_perms;
 allow hal_audio_default vendor_audiopcm_data_file:file create_file_perms;
 
 allow hal_audio_default vendor_log_file:dir r_dir_perms;
+
+# AudioReach (Lahaina-6-12): AGM/GSL kernel interface (/dev/audio_pkt, /dev/msm_audio_ion)
+allow hal_audio_default vendor_agm_device:chr_file rw_file_perms;
+allow hal_audio_default self:qipcrtr_socket create_socket_perms_no_ioctl;
+
+# dma-buf heaps used by ar_osal shared memory
+allow hal_audio_default dmabuf_system_heap_device:chr_file r_file_perms;
+allow hal_audio_default vendor_dmabuf_audio_heap_device:chr_file r_file_perms;
+allow hal_audio_default vendor_dmabuf_audio_ml_heap_device:chr_file r_file_perms;
+allow hal_audio_default vendor_dmabuf_system_uncached_heap_device:chr_file r_file_perms;
+
+# Sound card / audio device state
+allow hal_audio_default vendor_sysfs_agm:file rw_file_perms;
+allow hal_audio_default vendor_sysfs_agm:dir r_dir_perms;
+allow hal_audio vendor_sysfs_sndcard:file rw_file_perms;
+allow hal_audio_default sysfs:dir r_dir_perms;
+
+# ADSP SSR
+allow hal_audio_default vendor_sysfs_adsp_ssr:file w_file_perms;
+
+# Hexagon RPC (calibration/ACDB load path)
+allow hal_audio_default vendor_qdsp_device:chr_file r_file_perms;
+allow hal_audio_default vendor_xdsp_device:chr_file r_file_perms;
+r_dir_file(hal_audio, adsprpcd_file);
+get_prop(hal_audio, vendor_adsprpc_prop);
+
+# RT scheduling for LL/ULL audio threads
+allow hal_audio_default self:global_capability_class_set sys_nice;
+
+# AudioReach HAL sets vendor.audio.* (e.g. vendor.audio.ssr.trigger)
+set_prop(hal_audio, vendor_audio_prop)
