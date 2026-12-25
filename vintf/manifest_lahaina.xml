@@ -1,13 +1,5 @@
 <manifest version="2.0" type="device" target-level="7">
     <hal format="aidl">
-        <name>android.hardware.audio.core</name>
-        <version>3</version>
-        <fqname>IModule/default</fqname>
-        <fqname>IModule/r_submix</fqname>
-        <fqname>IModule/usb</fqname>
-        <fqname>IConfig/default</fqname>
-    </hal>
-    <hal format="aidl">
         <name>vendor.qti.hardware.agm</name>
         <version>1</version>
         <fqname>IAGM/default</fqname>
